@@ -1,3 +1,3 @@
 # llm-cli
  ## Flow
-  ![flow diagram](images/flow.png)
+  <img src="images/flow.png" width="600">
